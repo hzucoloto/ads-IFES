@@ -19,3 +19,5 @@
 - `senha.c`: Semana 9 · verificador de senha com do-while; repete "ERRO" até acertar e mostra "Acesso Liberado" (Fixação 5)
 
 - `total_compra.c`: Semana 9 · soma os preços de uma compra com do-while; ignora negativos e encerra no 0 (Avaliativa 6)
+
+- `inverso.c`: lê 10 números inteiros num vetor e mostra os números na ordem inversa (Semana 11, Vetores, Exercício de Fixação 9)
