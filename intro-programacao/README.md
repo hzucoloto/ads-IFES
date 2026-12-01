@@ -6,12 +6,16 @@
 
 - `compra.c` – Semana 4: caixa de mercado (preço − desconto) com `scanf`/`printf` e saída em `%.2f`.
 
-- `constantes_escopo.c`: Aula 5. Simulação de caixa de mercado que demonstra constantes (`#define` e `const`) e escopo de variáveis (local, global e estática), usando uma senha de atendimento estática.
+- `constantes_escopo.c`: Semana 5. Simulação de caixa de mercado que demonstra constantes (`#define` e `const`) e escopo de variáveis (local, global e estática), usando uma senha de atendimento estática.
 
-- caixa.c: exemplo da aula; desconto e forma de pagamento com switch, && , || e !
+- `caixa.c`: Semana 8 · exemplo da aula; desconto e forma de pagamento com switch, &&, || e !
 
-- dias.c: mostra o dia da semana a partir de um número (1 a 7) usando switch-case
+- `dias.c`: Semana 8 · mostra o dia da semana a partir de um número (1 a 7) usando switch-case
 
-- ordena.c: mostra três inteiros em ordem crescente usando else if e condições compostas (&&)
+- `ordena.c`: Semana 8 · mostra três inteiros em ordem crescente usando else if e condições compostas (&&)
 
-- calculadora.c: calculadora das 4 operações básicas com switch-case; trata divisão por zero
+- `calculadora.c`: Semana 8 · calculadora das 4 operações básicas com switch-case; trata divisão por zero
+
+- `senha.c`: Semana 9 · verificador de senha com do-while; repete "ERRO" até acertar e mostra "Acesso Liberado" (Fixação 5)
+
+- `total_compra.c`: Semana 9 · soma os preços de uma compra com do-while; ignora negativos e encerra no 0 (Avaliativa 6)
